@@ -1,4 +1,4 @@
-# **Installing Netdata on CentOS 8**
+# **Installing Netdata on CentOS**
 
 **Netdata** helps you monitor your computer or server in real-time. It shows CPU usage, RAM usage, and network data speed, making identifying and fixing issues quickly easy.
 
