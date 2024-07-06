@@ -1,6 +1,6 @@
-# **How to Install Netdata on CentOS 8**
+# **Installing Netdata on CentOS 8**
 
-**Netdata** is an Open Source real-time server monitoring tool. It collects real-time data like CPU usage, RAM usage, Load, SWAP usage, Bandwidth usage, Disk usage, etc.
+**Netdata** helps you monitor your computer or server in real-time. It shows CPU usage, RAM usage, and network data speed, making identifying and fixing issues quickly easy.
 
 Install EPEL Repo,
 ~~~
@@ -48,7 +48,7 @@ Netdata Dashboard
 
 Enter the following URL on the browser to access the Netdata dashboard.
 
-http://<Enter Your IP Here>:19999/
+http://<IP address here>:19999/
 
 
 
