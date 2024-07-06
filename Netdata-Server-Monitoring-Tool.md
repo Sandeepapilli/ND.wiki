@@ -1,4 +1,4 @@
-# **Installing Netdata on CentOS**
+# **Installing Netdata on CentOS OS**
 
 **Netdata** helps you monitor your computer or server in real-time. It shows CPU usage, RAM usage, and network data speed, making identifying and fixing issues quickly easy.
 
@@ -6,9 +6,8 @@ Install EPEL Repo,
 ~~~
 dnf install epel-release -y
 ~~~
-Output:
 
-Install the required packages,
+Install packages,
 ~~~
 dnf install git libuuid-devel autoconf automake pkgconfig zlib-devel curl findutils libmnl gcc make -y
 ~~~
@@ -19,17 +18,17 @@ git clone https://github.com/netdata/netdata.git --depth=100
 ~~~
 ## Build and Install Netdata
 
-Switch to Netdata directory and install required packages,
+Move to Netdata directory and install packages,
 ~~~
 cd netdata
 ~~~
 ./packaging/installer/install-required-packages.sh --non-interactive --dont-wait netdata
 
-Run the following script to build and install Netdata.
+Run the below script to build and install Netdata.
 ~~~
 ./netdata-installer.sh
 ~~~
-Once the installation is complete, you can start and enable the Netdata and verify the status.
+Next, you can start and enable the Netdata and verify the status.
 ~~~
 systemctl start netdata
 
