@@ -16,18 +16,21 @@ Clone Netdata from gituhub,
 ~~~
 git clone https://github.com/netdata/netdata.git --depth=100
 ~~~
+
 ## Build and Install Netdata
 
 Move to Netdata directory and install packages,
 ~~~
 cd netdata
-~~~
+
 ./packaging/installer/install-required-packages.sh --non-interactive --dont-wait netdata
+~~~
 
 Run the below script to build and install Netdata.
 ~~~
 ./netdata-installer.sh
 ~~~
+
 Next, you can start and enable the Netdata and verify the status.
 ~~~
 systemctl start netdata
@@ -36,15 +39,16 @@ systemctl enable netdata
 
 systemctl status netdata
 ~~~
-Firewall Configuration
+
+## Firewall Configuration
 
 Netdata listens on port 19999 by default, enabling ports in firewall to use Netdata from the browser.
 ~~~
 firewall-cmd --permanent --add-port=19999/tcp
 firewall-cmd --reload
 ~~~
-Netdata Dashboard
 
+## Netdata Dashboard
 Enter the following URL on the browser to access the Netdata dashboard.
 
 http://<IP address here>:19999/
